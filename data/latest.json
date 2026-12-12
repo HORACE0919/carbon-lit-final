@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026年12月11日 19:52",
+  "date": "2026-12-12",
+  "generated_at": "2026年12月12日 20:03",
   "final_count": 4,
   "candidate_count": 12,
   "ai_provider": "deterministic-fallback",
   "language_counts": {
-    "pool_zh": 418,
-    "pool_international": 664,
+    "pool_zh": 419,
+    "pool_international": 662,
     "final_zh": 0,
     "final_international": 4
   },
@@ -168,7 +168,7 @@
       "oa_evidence": "OpenAlex:gold",
       "auto_fulltext_eligible": true,
       "token_required": true,
-      "citation": 880,
+      "citation": 882,
       "abstract": "The vision of reaching a carbon peak and achieving carbon neutrality is guiding the low-carbon transition of China’s socioeconomic system. Currently, a research gap remains in the existing literature in terms of studies that systematically identify opportunities to achieve carbon neutrality. To address this gap, this study comprehensively collates and investigates 1105 published research studies regarding carbon peaking and carbon neutrality. In doing so, the principles of development in this area are quantitively analyzed from a space–time perspective. At the same time, this study traces shifts and alterations in research hotspots. This systematic review summarizes the priorities and standpoints of key industries on carbon peaking and carbon neutrality. Furthermore, with an emphasis on five key management science topics, the scientific concerns and strategic demands for these two carbon emission-reduction goals are clarified. The paper ends with theoretical insights on and practical countermeasures for actions, priority tasks, and policy measures that will enable China to achieve a carbon-neutral future. This study provides a complete picture of the research status on carbon peaking and carbon neutrality, as well as the research directions worth investigating in this field, which are crucial to the formulation of carbon peak and carbon neutrality policies.",
       "language_group": "international",
       "query_group": "international",
@@ -238,6 +238,51 @@
       "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
       "analysis_provider": "deterministic-fallback",
       "summary_zh": "主要发现：China's light industry is very important to global value chains, but we still don't know enough about how it contributes to embodied carbon emissions at the sector level. This research utilizes a global multi-regional input-output framework derived from the World Input-Output Database to measure both production-based a 参考价值：主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。"
+    },
+    {
+      "title": "Digitalization, trade-embodied carbon transfers, and heterogeneous environmental upgrading in global value chains: An input-output analysis in Europe",
+      "authors": [
+        "Zhonghe Wang"
+      ],
+      "year": 2026,
+      "journal": "International Review of Economics & Finance",
+      "partition": "Top",
+      "partition_match": "normalized_name",
+      "partition_subject": "经济学",
+      "doi": "10.1016/j.iref.2026.105968",
+      "issn": [
+        "1059-0560",
+        "1873-8036"
+      ],
+      "official_url": "https://doi.org/10.1016/j.iref.2026.105968",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026010828/pdf",
+      "oa_verified": true,
+      "oa_status": "OA已核验-OpenAlex",
+      "oa_evidence": "OpenAlex:gold",
+      "auto_fulltext_eligible": true,
+      "token_required": true,
+      "citation": 0,
+      "abstract": "The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This paper examines how digital inputs shape environmental upgrading in GVCs from the perspective of trade-embodied carbon emissions. Using a multi-regional input-output (MRIO) framework, we construct a country-sector-year panel for 27 European countries over 2000-2020. The results show that digital inputs significantly reduce net embodied emissions, mainly by lowering emissions embodied in exports rather than those embodied in imports. A structural decomposition analysis indicates that this reduction operates through lower emission intensity rather than changes in production structure or final demand. The effects are stronger in emerging Central and Eastern European (CEE) economies, particularly the manufacturing periphery and service-oriented economies, but insignificant in advanced European countries and the CEE manufacturing core. Across sectors, the effects are concentrated on manufacturing, especially pollution-intensive and low-technology industries. Furthermore, digital service inputs sourced from foreign countries, especially outside Europe, exert the strongest reduction effects, highlighting the role of extra-regional technology spillovers. These findings call for coordinating digital and climate policies and for combining open digital trade with Europe's",
+      "language_group": "international",
+      "query_group": "international",
+      "sources": [
+        "OpenAlex"
+      ],
+      "implementability_score": 0.74,
+      "relevance_score": 0.1837,
+      "total_score": 0.4845,
+      "access_mode": "oa_without_machine_readable_fulltext",
+      "analysis_basis": "abstract",
+      "analysis_basis_label": "公开摘要",
+      "fulltext_fetch_error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S1059056026010828/pdf",
+      "fulltext_chars": 0,
+      "manual_fulltext_recommended": true,
+      "finding_zh": "The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This ",
+      "reference_value_zh": "主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。",
+      "method_zh": "需根据全文或完整摘要进一步核验",
+      "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
+      "analysis_provider": "deterministic-fallback",
+      "summary_zh": "主要发现：The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This  参考价值：主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。"
     },
     {
       "title": "Analysis of the effects of green technology innovation and industrial structure upgrading on carbon emission intensity",
@@ -285,62 +330,6 @@
       "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
       "analysis_provider": "deterministic-fallback",
       "summary_zh": "主要发现：Global climate change has become one of the greatest challenges to human development. China's “dual carbon target” reflects the responsibility of a major country to combat global warming. Many countries have shown a surge of interest in reducing carbon emissions, but the spatial effect of carbon emissions has been larg 参考价值：主要服务论文一：可对照政策识别、减排机制与异质性分析设计。"
-    },
-    {
-      "title": "Worsening Carbon Inequality Embodied in Trade within China",
-      "authors": [
-        "Hongyu Zhang",
-        "Wei Zhang",
-        "Yaling Lu",
-        "Yuan Wang",
-        "Yuli Shan",
-        "Liying Ping",
-        "Heng Li",
-        "Lien-Chieh Lee",
-        "Tingyu Wang",
-        "Liang Chen",
-        "Hongqiang Jiang",
-        "Dong Cao"
-      ],
-      "year": 2023,
-      "journal": "Environmental Science & Technology",
-      "partition": "Top",
-      "partition_match": "normalized_name",
-      "partition_subject": "环境科学与生态学",
-      "doi": "10.1021/acs.est.2c05990",
-      "issn": [
-        "0013-936X",
-        "1520-5851"
-      ],
-      "official_url": "https://doi.org/10.1021/acs.est.2c05990",
-      "fulltext_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.2c05990",
-      "oa_verified": true,
-      "oa_status": "OA已核验-OpenAlex",
-      "oa_evidence": "OpenAlex:bronze",
-      "auto_fulltext_eligible": true,
-      "token_required": true,
-      "citation": 143,
-      "abstract": "The mismatch between trade-embodied economic benefits and CO2 emissions causes carbon inequality, which is seldom analyzed from the intracountry level, especially across a long-term period. This study applied an environmentally extended multiregional input-output model to trace this mismatch and measure the carbon inequality quantitatively within China during 2007-2017. The results show that during the past decade, China's national carbon inequality was continuously worsening with carbon Gini coefficients rising regardless of production- (0.21-0.30) or consumption-based (0.12-0.18) accounting. The regional carbon inequality was deteriorating, where less developed provinces with 20% of total value-added emitted 32.9% of total CO2 emissions in 2007, while this figure rose to 42.6% in 2017. The eastern provinces (Jiangsu and Shanghai) had entered into net economic and carbon beneficiaries keeping high trade advantages, by contrast the northwest provinces (Ningxia and Xinjiang) were trapped in a lose-lose situation with trade benefits declining by 68%. The southwest provinces (Yunnan and Guangxi) shifted from being net carbon and value-added exporters to net importers, stepping into the earlier development mode of eastern provinces. This hidden and exacerbated carbon inequality calls for regional-specific measures to avoid the dilemma of economic development and CO2 mitigation, which also gives a good reminder for the rising economies, like India.",
-      "language_group": "international",
-      "query_group": "international",
-      "sources": [
-        "OpenAlex"
-      ],
-      "implementability_score": 0.62,
-      "relevance_score": 0.1837,
-      "total_score": 0.4794,
-      "access_mode": "oa_without_machine_readable_fulltext",
-      "analysis_basis": "abstract",
-      "analysis_basis_label": "公开摘要",
-      "fulltext_fetch_error": "403 Client Error: Forbidden for url: https://pubs.acs.org/doi/pdf/10.1021/acs.est.2c05990",
-      "fulltext_chars": 0,
-      "manual_fulltext_recommended": true,
-      "finding_zh": "The mismatch between trade-embodied economic benefits and CO2 emissions causes carbon inequality, which is seldom analyzed from the intracountry level, especially across a long-term period. This study applied an environmentally extended multiregional input-output model to trace this mismatch and measure the carbon ineq",
-      "reference_value_zh": "主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。",
-      "method_zh": "需根据全文或完整摘要进一步核验",
-      "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
-      "analysis_provider": "deterministic-fallback",
-      "summary_zh": "主要发现：The mismatch between trade-embodied economic benefits and CO2 emissions causes carbon inequality, which is seldom analyzed from the intracountry level, especially across a long-term period. This study applied an environmentally extended multiregional input-output model to trace this mismatch and measure the carbon ineq 参考价值：主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。"
     }
   ],
   "candidates": [
@@ -371,7 +360,7 @@
       "oa_evidence": "OpenAlex:gold",
       "auto_fulltext_eligible": true,
       "token_required": true,
-      "citation": 880,
+      "citation": 882,
       "abstract": "The vision of reaching a carbon peak and achieving carbon neutrality is guiding the low-carbon transition of China’s socioeconomic system. Currently, a research gap remains in the existing literature in terms of studies that systematically identify opportunities to achieve carbon neutrality. To address this gap, this study comprehensively collates and investigates 1105 published research studies regarding carbon peaking and carbon neutrality. In doing so, the principles of development in this area are quantitively analyzed from a space–time perspective. At the same time, this study traces shifts and alterations in research hotspots. This systematic review summarizes the priorities and standpoints of key industries on carbon peaking and carbon neutrality. Furthermore, with an emphasis on five key management science topics, the scientific concerns and strategic demands for these two carbon emission-reduction goals are clarified. The paper ends with theoretical insights on and practical countermeasures for actions, priority tasks, and policy measures that will enable China to achieve a carbon-neutral future. This study provides a complete picture of the research status on carbon peaking and carbon neutrality, as well as the research directions worth investigating in this field, which are crucial to the formulation of carbon peak and carbon neutrality policies.",
       "language_group": "international",
       "query_group": "international",
@@ -441,6 +430,51 @@
       "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
       "analysis_provider": "deterministic-fallback",
       "summary_zh": "主要发现：China's light industry is very important to global value chains, but we still don't know enough about how it contributes to embodied carbon emissions at the sector level. This research utilizes a global multi-regional input-output framework derived from the World Input-Output Database to measure both production-based a 参考价值：主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。"
+    },
+    {
+      "title": "Digitalization, trade-embodied carbon transfers, and heterogeneous environmental upgrading in global value chains: An input-output analysis in Europe",
+      "authors": [
+        "Zhonghe Wang"
+      ],
+      "year": 2026,
+      "journal": "International Review of Economics & Finance",
+      "partition": "Top",
+      "partition_match": "normalized_name",
+      "partition_subject": "经济学",
+      "doi": "10.1016/j.iref.2026.105968",
+      "issn": [
+        "1059-0560",
+        "1873-8036"
+      ],
+      "official_url": "https://doi.org/10.1016/j.iref.2026.105968",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026010828/pdf",
+      "oa_verified": true,
+      "oa_status": "OA已核验-OpenAlex",
+      "oa_evidence": "OpenAlex:gold",
+      "auto_fulltext_eligible": true,
+      "token_required": true,
+      "citation": 0,
+      "abstract": "The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This paper examines how digital inputs shape environmental upgrading in GVCs from the perspective of trade-embodied carbon emissions. Using a multi-regional input-output (MRIO) framework, we construct a country-sector-year panel for 27 European countries over 2000-2020. The results show that digital inputs significantly reduce net embodied emissions, mainly by lowering emissions embodied in exports rather than those embodied in imports. A structural decomposition analysis indicates that this reduction operates through lower emission intensity rather than changes in production structure or final demand. The effects are stronger in emerging Central and Eastern European (CEE) economies, particularly the manufacturing periphery and service-oriented economies, but insignificant in advanced European countries and the CEE manufacturing core. Across sectors, the effects are concentrated on manufacturing, especially pollution-intensive and low-technology industries. Furthermore, digital service inputs sourced from foreign countries, especially outside Europe, exert the strongest reduction effects, highlighting the role of extra-regional technology spillovers. These findings call for coordinating digital and climate policies and for combining open digital trade with Europe's",
+      "language_group": "international",
+      "query_group": "international",
+      "sources": [
+        "OpenAlex"
+      ],
+      "implementability_score": 0.74,
+      "relevance_score": 0.1837,
+      "total_score": 0.4845,
+      "access_mode": "oa_without_machine_readable_fulltext",
+      "analysis_basis": "abstract",
+      "analysis_basis_label": "公开摘要",
+      "fulltext_fetch_error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S1059056026010828/pdf",
+      "fulltext_chars": 0,
+      "manual_fulltext_recommended": true,
+      "finding_zh": "The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This ",
+      "reference_value_zh": "主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。",
+      "method_zh": "需根据全文或完整摘要进一步核验",
+      "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
+      "analysis_provider": "deterministic-fallback",
+      "summary_zh": "主要发现：The synergy between digital transition and environmental sustainability has become a focal point of international attention. Amid intensifying climate challenges and deepening globalization, reducing the carbon intensity of exports is essential for aligning trade growth with low-carbon global value chains (GVCs). This  参考价值：主要服务论文二：可对照其碳流边界、MRIO部门聚合与责任分担口径。"
     },
     {
       "title": "Analysis of the effects of green technology innovation and industrial structure upgrading on carbon emission intensity",
@@ -896,54 +930,6 @@
       "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
       "analysis_provider": "deterministic-fallback",
       "summary_zh": "主要发现：Clarifying the characteristics of industrial spatial agglomeration within urban agglomerations and the associated impact mechanism on carbon emission intensity is crucial for formulating regional collaborative carbon reduction strategies. Focusing on China’s 18 major urban agglomerations and employing methods such as t 参考价值：主要服务论文一：可对照政策识别、减排机制与异质性分析设计。"
-    },
-    {
-      "title": "Assessing the green low-carbon innovation effect of digital-real integration in the Yangtze River Delta urban agglomeration",
-      "authors": [
-        "Meijuan Hu",
-        "Gong Chen",
-        "Yujia Zheng",
-        "Zaijun Li"
-      ],
-      "year": 2026,
-      "journal": "International Review of Economics &amp; Finance",
-      "partition": "Top",
-      "partition_match": "issn",
-      "partition_subject": "经济学",
-      "doi": "10.1016/j.iref.2026.104986",
-      "issn": [
-        "1059-0560"
-      ],
-      "official_url": "https://doi.org/10.1016/j.iref.2026.104986",
-      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026000997/pdf",
-      "oa_verified": true,
-      "oa_status": "OA已核验-OpenAlex",
-      "oa_evidence": "OpenAlex:gold",
-      "auto_fulltext_eligible": true,
-      "token_required": true,
-      "citation": 5,
-      "abstract": "In the global pursuit of green low-carbon transition, green low-carbon innovation (GLCI) serves as a core driver, and the integration of the digital and real economy (IDR) holds transformative potential to accelerate this process. However, the spatio-temporal dynamics between IDR and GLCI, along with the nonlinear and heterogeneous impacts of IDR on GLCI, remain insufficiently explored. Focusing on the Yangtze River Delta (YRD), this study employs multidimensional spatio-temporal analysis methods, spatial simultaneous equation model, boosted regression tree, and geographically weighted random forest model to bridge existing research gaps and elucidate pathways to strengthen IDR-GLCI synergy. Key findings are as follows: (1) Both IDR and GLCI exhibited consistent upward trends across the YRD, yet displayed marked regional disparities, featuring a prominent Z-shaped high-value corridor alongside low-value clusters in less-developed peripheral areas. (2) A strengthening temporal synergy and predominantly positive spatial correlation characterized the IDR-GLCI relationship, with stronger correlations in central cities and weaker in northern peripheries. Stable spatio-temporal dependencies and and lock-in effects persisted, manifesting as HIDRHGLCI clusters in advanced cities and LIDRLGLCI clusters in less-developed regions. (3) IDR exerted a significant direct positive effect on GLCI, although its indirect effect remained positive yet insignificant. Green financial support, industrial intelligence transformation, and corporate ESG performance emerged as primary channels for thi",
-      "language_group": "international",
-      "query_group": "international",
-      "sources": [
-        "Crossref",
-        "OpenAlex"
-      ],
-      "implementability_score": 0.5,
-      "relevance_score": 0.1837,
-      "total_score": 0.45,
-      "access_mode": "oa_without_machine_readable_fulltext",
-      "analysis_basis": "abstract",
-      "analysis_basis_label": "公开摘要",
-      "fulltext_fetch_error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S1059056026000997/pdf",
-      "fulltext_chars": 0,
-      "manual_fulltext_recommended": true,
-      "finding_zh": "In the global pursuit of green low-carbon transition, green low-carbon innovation (GLCI) serves as a core driver, and the integration of the digital and real economy (IDR) holds transformative potential to accelerate this process. However, the spatio-temporal dynamics between IDR and GLCI, along with the nonlinear and ",
-      "reference_value_zh": "主要服务论文三：可对照CCER制度边界、价值实现链条与激励机制。",
-      "method_zh": "需根据全文或完整摘要进一步核验",
-      "limitations_zh": "当前仅使用公开摘要；AI调用失败：SiliconFlow: RuntimeError: SiliconFlow HTTP 401: Token is invalid. | Gemini: RuntimeError: Gemini HTTP 400: Invalid valu",
-      "analysis_provider": "deterministic-fallback",
-      "summary_zh": "主要发现：In the global pursuit of green low-carbon transition, green low-carbon innovation (GLCI) serves as a core driver, and the integration of the digital and real economy (IDR) holds transformative potential to accelerate this process. However, the spatio-temporal dynamics between IDR and GLCI, along with the nonlinear and  参考价值：主要服务论文三：可对照CCER制度边界、价值实现链条与激励机制。"
     }
   ]
 }
