@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026年12月16日 18:01",
+  "date": "2026-12-17",
+  "generated_at": "2026年12月17日 10:56",
   "final_count": 4,
   "candidate_count": 12,
   "ai_provider": "deterministic-fallback",
   "language_counts": {
-    "pool_zh": 419,
+    "pool_zh": 418,
     "pool_international": 662,
     "final_zh": 0,
     "final_international": 4
