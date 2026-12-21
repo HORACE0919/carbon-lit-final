@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026年12月20日 09:34",
+  "date": "2026-12-21",
+  "generated_at": "2026年12月21日 09:44",
   "final_count": 4,
   "candidate_count": 12,
   "ai_provider": "deterministic-fallback",
   "language_counts": {
-    "pool_zh": 423,
-    "pool_international": 662,
+    "pool_zh": 422,
+    "pool_international": 663,
     "final_zh": 0,
     "final_international": 4
   },
@@ -120,7 +120,7 @@
       "group": "zh",
       "query": "林业碳汇CCER价值实现生态保护激励机制",
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": ""
     },
     {
@@ -217,7 +217,7 @@
       "oa_evidence": "OpenAlex:gold",
       "auto_fulltext_eligible": true,
       "token_required": true,
-      "citation": 889,
+      "citation": 890,
       "abstract": "The vision of reaching a carbon peak and achieving carbon neutrality is guiding the low-carbon transition of China’s socioeconomic system. Currently, a research gap remains in the existing literature in terms of studies that systematically identify opportunities to achieve carbon neutrality. To address this gap, this study comprehensively collates and investigates 1105 published research studies regarding carbon peaking and carbon neutrality. In doing so, the principles of development in this area are quantitively analyzed from a space–time perspective. At the same time, this study traces shifts and alterations in research hotspots. This systematic review summarizes the priorities and standpoints of key industries on carbon peaking and carbon neutrality. Furthermore, with an emphasis on five key management science topics, the scientific concerns and strategic demands for these two carbon emission-reduction goals are clarified. The paper ends with theoretical insights on and practical countermeasures for actions, priority tasks, and policy measures that will enable China to achieve a carbon-neutral future. This study provides a complete picture of the research status on carbon peaking and carbon neutrality, as well as the research directions worth investigating in this field, which are crucial to the formulation of carbon peak and carbon neutrality policies.",
       "language_group": "international",
       "query_group": "international",
@@ -411,7 +411,7 @@
       "oa_evidence": "OpenAlex:gold",
       "auto_fulltext_eligible": true,
       "token_required": true,
-      "citation": 889,
+      "citation": 890,
       "abstract": "The vision of reaching a carbon peak and achieving carbon neutrality is guiding the low-carbon transition of China’s socioeconomic system. Currently, a research gap remains in the existing literature in terms of studies that systematically identify opportunities to achieve carbon neutrality. To address this gap, this study comprehensively collates and investigates 1105 published research studies regarding carbon peaking and carbon neutrality. In doing so, the principles of development in this area are quantitively analyzed from a space–time perspective. At the same time, this study traces shifts and alterations in research hotspots. This systematic review summarizes the priorities and standpoints of key industries on carbon peaking and carbon neutrality. Furthermore, with an emphasis on five key management science topics, the scientific concerns and strategic demands for these two carbon emission-reduction goals are clarified. The paper ends with theoretical insights on and practical countermeasures for actions, priority tasks, and policy measures that will enable China to achieve a carbon-neutral future. This study provides a complete picture of the research status on carbon peaking and carbon neutrality, as well as the research directions worth investigating in this field, which are crucial to the formulation of carbon peak and carbon neutrality policies.",
       "language_group": "international",
       "query_group": "international",
