@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026年12月26日 10:42",
+  "date": "2026-12-27",
+  "generated_at": "2026年12月27日 10:08",
   "final_count": 4,
   "candidate_count": 12,
   "ai_provider": "deterministic-fallback",
   "language_counts": {
-    "pool_zh": 428,
+    "pool_zh": 429,
     "pool_international": 664,
     "final_zh": 0,
     "final_international": 4
@@ -104,7 +104,7 @@
       "group": "zh",
       "query": "京津冀 隐含碳 投入产出 责任分担 区域间转移",
       "ok": true,
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
