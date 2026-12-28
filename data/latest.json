@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026年12月27日 10:08",
+  "date": "2026-12-28",
+  "generated_at": "2026年12月28日 10:33",
   "final_count": 4,
   "candidate_count": 12,
   "ai_provider": "deterministic-fallback",
   "language_counts": {
-    "pool_zh": 429,
-    "pool_international": 664,
+    "pool_zh": 372,
+    "pool_international": 651,
     "final_zh": 0,
     "final_international": 4
   },
@@ -48,7 +48,7 @@
       "group": "international",
       "query": "forest carbon sink CCER voluntary carbon market China ecological compensation incentive",
       "ok": true,
-      "count": 80,
+      "count": 77,
       "error": ""
     },
     {
@@ -79,9 +79,9 @@
       "source": "Crossref",
       "group": "zh",
       "query": "京津冀碳排放区域协调发展政策效应准实验",
-      "ok": true,
-      "count": 80,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "source": "OpenAlex",
